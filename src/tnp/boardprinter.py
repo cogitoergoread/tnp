@@ -13,7 +13,7 @@ from tnp import __version__
 BP_LOGGER = logging.getLogger("tnp.boarprinter")
 BS = 200  # Border space, between printed 10x10 squares.
 SW = 100  # Square Width, one cell element of the 10x10 squares.
-SB = 5  # stroke_width for border
+SB = 8  # stroke_width for border
 SI = 1  # stroke_width for inner lines
 FS = 40
 
