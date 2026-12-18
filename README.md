@@ -52,3 +52,6 @@ Canvas size:
  - Inter shape lines are thin
  - Borders between different shpaes are thick
 
+## Output
+
+Writes output to `/tmp/boards.svg`
